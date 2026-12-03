@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.mvrksn-cmd/acepilot-mcp",
+  "description": "MCP server for AcePilot paid x402 data routes on Base. Data, not advice.",
+  "version": "0.1.0",
+  "websiteUrl": "https://aeroacepilot.xyz",
+  "repository": {
+    "url": "https://github.com/mvrksn-cmd/acepilot",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "acepilot-mcp",
+      "version": "0.1.0",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ACEPILOT_PRIVATE_KEY",
+          "description": "Caller's own 0x-prefixed 32-byte key used only to sign x402 payments. Never shipped with the package.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "ACEPILOT_MAX_SPEND_USDC",
+          "description": "Per-session spend cap in USDC. A payment that would exceed the cap is not sent.",
+          "isRequired": false,
+          "format": "string",
+          "default": "0.15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "acepilot-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for AcePilot paid x402 data routes on Base. Data, not advice.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "acepilot-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node test/client.test.mjs && node test/no-key.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mvrksn-cmd/acepilot.git",
+    "directory": "mcp"
+  },
+  "keywords": [
+    "mcp",
+    "x402",
+    "acepilot",
+    "base"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@x402/evm": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "viem": "2.57.13",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "io.github.mvrksn-cmd/acepilot-mcp"
+}
