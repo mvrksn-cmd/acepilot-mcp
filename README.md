@@ -1,5 +1,7 @@
 # acepilot-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mvrksn-cmd-acepilot-mcp-4cc5dc54/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mvrksn-cmd-acepilot-mcp-4cc5dc54)
+
 ## Links
 
 - Buy / usage guide: https://aeroacepilot.xyz/docs/BUY.md
