@@ -147,3 +147,7 @@ plus every other currently listed paid data route, and the free `catalogue` and 
 ## License
 
 MIT, for this `mcp/` client package only. The rest of the AcePilot repository remains proprietary. See `LICENSE`.
+
+## Glama
+
+Browse the tools and check the quality score of this server on [Glama](https://glama.ai/mcp/servers/mvrksn-cmd/acepilot-mcp), where you can test it online using MCP Inspector.
